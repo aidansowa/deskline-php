@@ -1,0 +1,38 @@
+{
+  "name": "deskline/deskline-php",
+  "description": "PHP SDK for Deskline unified API: connectors, Vault, REST dispatch, MCP, custom fields, webhooks, and change feed.",
+  "type": "library",
+  "license": "MIT",
+  "require": {
+    "php": ">=8.1",
+    "ext-json": "*",
+    "ext-openssl": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "Deskline\\": "src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Deskline LLC",
+      "email": "aidansowa@deskline.dev",
+      "homepage": "https://deskline.dev"
+    }
+  ],
+  "homepage": "https://deskline.dev",
+  "keywords": [
+    "deskline",
+    "unified-api",
+    "sdk",
+    "mcp",
+    "webhooks",
+    "vault"
+  ],
+  "support": {
+    "email": "aidansowa@deskline.dev",
+    "docs": "https://deskline.dev/docs/sdk",
+    "issues": "https://github.com/aidansowa/deskline-php/issues",
+    "source": "https://github.com/aidansowa/deskline-php"
+  }
+}
